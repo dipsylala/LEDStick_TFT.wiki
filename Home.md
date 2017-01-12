@@ -8,7 +8,7 @@ The glue. Sort out your hardware here, get your configuration, instantiate your 
 These provide per-effect configuration based on the hardware available. Currently assuming a TFT and may offer a preview on the stick if appropriate. If you were to change how to configure an effect, this is what you'd replace (eg  configuration by Bluetooth/pixie dust)
 
 ## Effect.cpp/h
-This is effect code. Should know directly about hardware, using LEDStick as the interface to the stick. Generate more of these and make more effects.
+This is effect code. Should know only about the LED Stick hardware, using LEDStick as the interface to the stick. Generate more of these and make more effects.
 
 ## PaintingStateMaching.cpp/h
 When you're painting, this is what controls what happens. Currently it assumes input via the screen or a trigger on pin 10. When you first start painting, it is in 'Waiting' mode. The effect states are set in 'PaintinsgState.h':
